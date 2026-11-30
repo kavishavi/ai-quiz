@@ -4850,6 +4850,545 @@
           "source": "https://en.wikipedia.org/wiki/Digital_detox"
         }
       ]
+    },
+    {
+      "date": "2027-01-12",
+      "questions": [
+        {
+          "id": 379,
+          "question": "In machine learning, what is a hyperparameter?",
+          "option_1": "a parameter learned from data",
+          "option_2": "a value set before training to control learning",
+          "option_3": "the model's final accuracy score",
+          "option_4": "the training file size",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "Learning rate and batch size are classic hyperparameters.",
+          "source": "https://en.wikipedia.org/wiki/Hyperparameter_(machine_learning)"
+        },
+        {
+          "id": 380,
+          "question": "Which early AI pioneer later wrote 'Computer Power and Human Reason', a famous criticism of AI?",
+          "option_1": "Claude Elwood Shannon",
+          "option_2": "Warren S. McCulloch",
+          "option_3": "Nathaniel Rochester",
+          "option_4": "Joseph Weizenbaum",
+          "correct_answer": 4,
+          "category": "Milestones",
+          "note": "He created the ELIZA chatbot while a professor at MIT.",
+          "source": "https://en.wikipedia.org/wiki/Joseph_Weizenbaum"
+        },
+        {
+          "id": 381,
+          "question": "In machine learning, regularization is used mainly to...",
+          "option_1": "reduce overfitting and improve generalization",
+          "option_2": "make training finish faster",
+          "option_3": "compress images to save space",
+          "option_4": "translate between human languages",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "It adds penalties or constraints so models prefer simpler solutions.",
+          "source": "https://en.wikipedia.org/wiki/Regularization_(mathematics)"
+        },
+        {
+          "id": 382,
+          "question": "Dream Machine, a text-to-video model launched in June 2024, was created by which company?",
+          "option_1": "Runway",
+          "option_2": "Pika Labs",
+          "option_3": "Luma Labs",
+          "option_4": "Kaiber",
+          "correct_answer": 3,
+          "category": "Today's AI tools",
+          "note": "It generates video from user prompts or still images.",
+          "source": "https://en.wikipedia.org/wiki/Luma_AI"
+        },
+        {
+          "id": 383,
+          "question": "Identity theft means using another person's identifying information without permission to...",
+          "option_1": "improve their credit score",
+          "option_2": "commit fraud or other crimes",
+          "option_3": "register them to vote",
+          "option_4": "sign them up for newsletters",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "The term identity theft was coined in 1964.",
+          "source": "https://en.wikipedia.org/wiki/Identity_theft"
+        },
+        {
+          "id": 384,
+          "question": "Predictive policing uses mathematics and analytics in law enforcement to identify...",
+          "option_1": "active missing persons investigations",
+          "option_2": "traffic light timing patterns",
+          "option_3": "court filing errors",
+          "option_4": "potential criminal activity",
+          "correct_answer": 4,
+          "category": "AI in the world",
+          "note": "Critics warn it can disproportionately affect communities of color due to selection bias.",
+          "source": "https://en.wikipedia.org/wiki/Predictive_policing"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "questions": [
+        {
+          "id": 385,
+          "question": "Edward Feigenbaum, winner of the 1994 Turing Award with Raj Reddy, is often called the father of...",
+          "option_1": "personal computers",
+          "option_2": "computer mice",
+          "option_3": "expert systems",
+          "option_4": "laser printers",
+          "correct_answer": 3,
+          "category": "Milestones",
+          "note": "He is an American computer scientist working in artificial intelligence.",
+          "source": "https://en.wikipedia.org/wiki/Edward_Feigenbaum"
+        },
+        {
+          "id": 386,
+          "question": "The vanishing gradient problem makes deep networks hard to train because gradients become...",
+          "option_1": "too small in earlier layers",
+          "option_2": "too large in the loss function",
+          "option_3": "randomly shuffled each step",
+          "option_4": "stored in the wrong file format",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "Backpropagation multiplies many small numbers across layers, shrinking early gradients.",
+          "source": "https://en.wikipedia.org/wiki/Vanishing_gradient_problem"
+        },
+        {
+          "id": 387,
+          "question": "Qwen (Tongyi Qianwen) is a family of large language models developed by which company?",
+          "option_1": "Tencent Holdings",
+          "option_2": "Huawei Technologies",
+          "option_3": "Lenovo Group Limited",
+          "option_4": "Alibaba Cloud",
+          "correct_answer": 4,
+          "category": "Today's AI tools",
+          "note": "Most Qwen models are released with open weights.",
+          "source": "https://en.wikipedia.org/wiki/Qwen"
+        },
+        {
+          "id": 388,
+          "question": "Confirmation bias is the tendency to search for and favor information that...",
+          "option_1": "challenges the beliefs we already hold",
+          "option_2": "supports what we already believe",
+          "option_3": "was published most recently online",
+          "option_4": "is the hardest to understand",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "It is strongest for desired outcomes and emotionally charged issues.",
+          "source": "https://en.wikipedia.org/wiki/Confirmation_bias"
+        },
+        {
+          "id": 389,
+          "question": "Clearview AI provides facial recognition software primarily to...",
+          "option_1": "law enforcement and other government agencies",
+          "option_2": "hospitals, clinics, and other healthcare providers",
+          "option_3": "private schools and public libraries",
+          "option_4": "professional sports leagues",
+          "correct_answer": 1,
+          "category": "AI in the world",
+          "note": "Its algorithm matches faces to a huge database of images collected from the internet.",
+          "source": "https://en.wikipedia.org/wiki/Clearview_AI"
+        },
+        {
+          "id": 390,
+          "question": "In Avengers: Age of Ultron, the villain Ultron is...",
+          "option_1": "an alien warlord arriving from deep space",
+          "option_2": "a mutant villain with magnetic powers",
+          "option_3": "an AI peacekeeping program that goes wrong",
+          "option_4": "a sorcerer from another dimension",
+          "correct_answer": 3,
+          "category": "Fun & culture",
+          "note": "James Spader voiced Ultron in the 2015 Marvel film.",
+          "source": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "questions": [
+        {
+          "id": 391,
+          "question": "In self-supervised learning, a model generates its training signals from...",
+          "option_1": "a book of hand-written grammar rules",
+          "option_2": "live video streams only",
+          "option_3": "human feedback on every example",
+          "option_4": "the data itself, without external labels",
+          "correct_answer": 4,
+          "category": "How AI works",
+          "note": "It leverages inherent structures within the input data.",
+          "source": "https://en.wikipedia.org/wiki/Self-supervised_learning"
+        },
+        {
+          "id": 392,
+          "question": "ERNIE Bot (Wenxin Yiyan) is an AI chatbot developed by which Chinese company?",
+          "option_1": "Alibaba",
+          "option_2": "Baidu",
+          "option_3": "ByteDance",
+          "option_4": "Xiaomi",
+          "correct_answer": 2,
+          "category": "Today's AI tools",
+          "note": "It was first released for invited testing in March 2023.",
+          "source": "https://en.wikipedia.org/wiki/ERNIE_Bot"
+        },
+        {
+          "id": 393,
+          "question": "Vishing (voice phishing) uses phone calls, often over VoIP, to...",
+          "option_1": "offer free upgrades for a brand-new phone plan",
+          "option_2": "test mobile network coverage",
+          "option_3": "steal personal or financial information",
+          "option_4": "conduct customer satisfaction surveys",
+          "correct_answer": 3,
+          "category": "Using AI well",
+          "note": "Fraudsters often use caller ID spoofing to look trustworthy.",
+          "source": "https://en.wikipedia.org/wiki/Voice_phishing"
+        },
+        {
+          "id": 394,
+          "question": "Broadly defined, military robots date back to World War II in the form of...",
+          "option_1": "German Goliath tracked mines and Soviet teletanks",
+          "option_2": "the Japanese kamikaze pilots flying explosive aircraft",
+          "option_3": "American radar stations along the coast",
+          "option_4": "British codebreaking machines at Bletchley",
+          "correct_answer": 1,
+          "category": "AI in the world",
+          "note": "The MQ-1 Predator drone later made aerial robots practical for intelligence work.",
+          "source": "https://en.wikipedia.org/wiki/Military_robot"
+        },
+        {
+          "id": 395,
+          "question": "In the 2015 film Chappie, the title robot is a law-enforcement robot who...",
+          "option_1": "is stranded on a spaceship far from Earth",
+          "option_2": "is sent far back in time",
+          "option_3": "is buried deep in the desert",
+          "option_4": "is captured and taught by gangsters",
+          "correct_answer": 4,
+          "category": "Fun & culture",
+          "note": "The film is set and shot in Johannesburg.",
+          "source": "https://en.wikipedia.org/wiki/Chappie_(film)"
+        },
+        {
+          "id": 396,
+          "question": "Cross-validation checks a model by...",
+          "option_1": "copying weights to new servers",
+          "option_2": "training and testing it on different portions of the data",
+          "option_3": "running it on older hardware",
+          "option_4": "feeding it random noise",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "It estimates how results will generalize to an independent data set.",
+          "source": "https://en.wikipedia.org/wiki/Cross-validation_(statistics)"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "questions": [
+        {
+          "id": 397,
+          "question": "Canva, the design platform launched in 2013, is best known for making what easy for non-designers?",
+          "option_1": "graphic design with drag-and-drop templates",
+          "option_2": "live streaming of multiplayer online video games",
+          "option_3": "preparing income tax returns",
+          "option_4": "printing objects in 3D",
+          "correct_answer": 1,
+          "category": "Today's AI tools",
+          "note": "The Australian company operates on a freemium model.",
+          "source": "https://en.wikipedia.org/wiki/Canva"
+        },
+        {
+          "id": 398,
+          "question": "Your digital footprint is...",
+          "option_1": "a tiny tracking chip implanted inside your phone",
+          "option_2": "your personal typing speed score",
+          "option_3": "the traceable record of your online activities",
+          "option_4": "the dust sitting on your keyboard",
+          "correct_answer": 3,
+          "category": "Using AI well",
+          "note": "Passive footprints come from browsing data; active ones from what we deliberately share.",
+          "source": "https://en.wikipedia.org/wiki/Digital_footprint"
+        },
+        {
+          "id": 399,
+          "question": "A robo-advisor provides financial advice...",
+          "option_1": "only in person at bank branches",
+          "option_2": "online, with minimal human intervention, using algorithms",
+          "option_3": "through postal mail forms",
+          "option_4": "via weekly TV shows",
+          "correct_answer": 2,
+          "category": "AI in the world",
+          "note": "Its algorithms are designed by human advisors and coded by programmers.",
+          "source": "https://en.wikipedia.org/wiki/Robo-advisor"
+        },
+        {
+          "id": 400,
+          "question": "Ghost in the Shell follows counter-terrorist unit Public Security Section 9, led by...",
+          "option_1": "Captain Harlock",
+          "option_2": "Colonel Roy Mustang",
+          "option_3": "Commander John Shepard",
+          "option_4": "Major Motoko Kusanagi",
+          "correct_answer": 4,
+          "category": "Fun & culture",
+          "note": "The franchise began as a manga by Masamune Shirow, serialized from 1989 to 1991.",
+          "source": "https://en.wikipedia.org/wiki/Ghost_in_the_Shell"
+        },
+        {
+          "id": 401,
+          "question": "Data cleansing (data cleaning) means...",
+          "option_1": "encrypting files before long-term storage",
+          "option_2": "backing up photos to the cloud",
+          "option_3": "finding and fixing corrupt or inaccurate records in a dataset",
+          "option_4": "deleting old emails",
+          "correct_answer": 3,
+          "category": "AI basics",
+          "note": "After cleansing, a dataset should be consistent with similar datasets.",
+          "source": "https://en.wikipedia.org/wiki/Data_cleansing"
+        },
+        {
+          "id": 402,
+          "question": "Rodney Brooks, former director of MIT's AI lab CSAIL, co-founded which robotics company?",
+          "option_1": "iRobot",
+          "option_2": "Boston Dynamics",
+          "option_3": "Fanuc",
+          "option_4": "ABB",
+          "correct_answer": 1,
+          "category": "Milestones",
+          "note": "The Australian roboticist popularized the actionist approach to robotics.",
+          "source": "https://en.wikipedia.org/wiki/Rodney_Brooks"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "questions": [
+        {
+          "id": 403,
+          "question": "Screen time refers to...",
+          "option_1": "the warm-up time a projector needs before showing slides",
+          "option_2": "time spent using devices with display screens",
+          "option_3": "how long a television warranty lasts",
+          "option_4": "the runtime of a movie",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "It is correlated with mental and physical effects in child development.",
+          "source": "https://en.wikipedia.org/wiki/Screen_time"
+        },
+        {
+          "id": 404,
+          "question": "A smart city uses digital technology and data to improve...",
+          "option_1": "weather forecasting for all the local farms",
+          "option_2": "satellite TV coverage",
+          "option_3": "airline ticket prices",
+          "option_4": "city services like traffic, utilities and waste",
+          "correct_answer": 4,
+          "category": "AI in the world",
+          "note": "Data is collected from citizens, devices, buildings and cameras.",
+          "source": "https://en.wikipedia.org/wiki/Smart_city"
+        },
+        {
+          "id": 405,
+          "question": "In Person of Interest, Harold Finch builds a government computer program called...",
+          "option_1": "the Machine",
+          "option_2": "the Oracle of Delphi",
+          "option_3": "the Grand Architect",
+          "option_4": "the Power Grid",
+          "correct_answer": 1,
+          "category": "Fun & culture",
+          "note": "It predicts terrorist acts by collating all sources of information.",
+          "source": "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)"
+        },
+        {
+          "id": 406,
+          "question": "Symbolic AI represents problems using...",
+          "option_1": "recorded sound waves and their frequencies",
+          "option_2": "raw pixel brightness values",
+          "option_3": "human-readable symbols, logic and search",
+          "option_4": "tables of random numbers",
+          "correct_answer": 3,
+          "category": "AI basics",
+          "note": "It powered expert systems and automated theorem provers.",
+          "source": "https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence"
+        },
+        {
+          "id": 407,
+          "question": "Sebastian Thrun, co-founder of Google X and Udacity, is best known for his work on...",
+          "option_1": "smartphone design",
+          "option_2": "self-driving cars",
+          "option_3": "video game consoles",
+          "option_4": "web search ads",
+          "correct_answer": 2,
+          "category": "Milestones",
+          "note": "He led the Stanford team that won the 2005 DARPA Grand Challenge.",
+          "source": "https://en.wikipedia.org/wiki/Sebastian_Thrun"
+        },
+        {
+          "id": 408,
+          "question": "XGBoost is a popular open-source library for...",
+          "option_1": "database crash recovery",
+          "option_2": "digital photo retouching",
+          "option_3": "website hosting plans",
+          "option_4": "gradient boosting",
+          "correct_answer": 4,
+          "category": "How AI works",
+          "note": "Its name stands for eXtreme Gradient Boosting.",
+          "source": "https://en.wikipedia.org/wiki/XGBoost"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "questions": [
+        {
+          "id": 409,
+          "question": "A digital twin is a computational model of a real-world product or system used for...",
+          "option_1": "printing out duplicate copies of paper receipts",
+          "option_2": "backing up old family photos",
+          "option_3": "simulation, monitoring and maintenance",
+          "option_4": "cloning old phone contacts",
+          "correct_answer": 3,
+          "category": "AI in the world",
+          "note": "Unlike a plain simulation, it continuously syncs with real data from its physical counterpart.",
+          "source": "https://en.wikipedia.org/wiki/Digital_twin"
+        },
+        {
+          "id": 410,
+          "question": "The British anthology series Black Mirror, created by Charlie Brooker, mostly explores...",
+          "option_1": "dark futures shaped by new technology",
+          "option_2": "detective stories set in the Victorian era",
+          "option_3": "competitive cooking shows",
+          "option_4": "courtroom trial dramas",
+          "correct_answer": 1,
+          "category": "Fun & culture",
+          "note": "The series was inspired by The Twilight Zone.",
+          "source": "https://en.wikipedia.org/wiki/Black_Mirror"
+        },
+        {
+          "id": 411,
+          "question": "Connectionism models mental processes using...",
+          "option_1": "hand-drawn flowcharts on paper",
+          "option_2": "clockwork gears and pulleys",
+          "option_3": "loops of magnetic tape",
+          "option_4": "artificial neural networks",
+          "correct_answer": 4,
+          "category": "AI basics",
+          "note": "The 1969 book Perceptrons by Minsky and Papert cooled funding for early connectionist research.",
+          "source": "https://en.wikipedia.org/wiki/Connectionism"
+        },
+        {
+          "id": 412,
+          "question": "Timnit Gebru, founder of the Distributed Artificial Intelligence Research Institute (DAIR), is known for work on...",
+          "option_1": "design of quantum computing hardware",
+          "option_2": "algorithmic bias and AI ethics",
+          "option_3": "semiconductor chip manufacturing",
+          "option_4": "digital video compression",
+          "correct_answer": 2,
+          "category": "Milestones",
+          "note": "She co-founded Black in AI and formerly co-led the Ethical AI team at Google.",
+          "source": "https://en.wikipedia.org/wiki/Timnit_Gebru"
+        },
+        {
+          "id": 413,
+          "question": "AdaBoost improves classification accuracy by...",
+          "option_1": "removing every single one of the training labels first",
+          "option_2": "doubling the input image resolution",
+          "option_3": "combining many weak learners into a weighted sum",
+          "option_4": "rounding outputs to whole numbers",
+          "correct_answer": 3,
+          "category": "How AI works",
+          "note": "Yoav Freund and Robert Schapire formulated it in 1995.",
+          "source": "https://en.wikipedia.org/wiki/AdaBoost"
+        },
+        {
+          "id": 414,
+          "question": "Kling AI, made by the Beijing-based company Kuaishou, generates...",
+          "option_1": "videos from text prompts",
+          "option_2": "spreadsheets from paper receipts",
+          "option_3": "maps from street addresses",
+          "option_4": "music from saved playlists",
+          "correct_answer": 1,
+          "category": "Today's AI tools",
+          "note": "It was launched for public testing in June 2024.",
+          "source": "https://en.wikipedia.org/wiki/Kling_AI"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "questions": [
+        {
+          "id": 415,
+          "question": "The 2023 film The Creator is set in 2070 during a war between humans and...",
+          "option_1": "an unstoppable zombie virus",
+          "option_2": "a massive invading alien army",
+          "option_3": "a sudden rogue nation state",
+          "option_4": "artificial intelligence",
+          "correct_answer": 4,
+          "category": "Fun & culture",
+          "note": "Gareth Edwards directed it; the war began after an AI nuclear detonation in Los Angeles.",
+          "source": "https://en.wikipedia.org/wiki/The_Creator_(2023_film)"
+        },
+        {
+          "id": 416,
+          "question": "Feature learning (representation learning) lets a system...",
+          "option_1": "order replacement hardware by itself",
+          "option_2": "automatically discover the features it needs from raw data",
+          "option_3": "delete duplicate files by itself",
+          "option_4": "email weekly reports by itself",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "It replaces manual feature engineering.",
+          "source": "https://en.wikipedia.org/wiki/Feature_learning"
+        },
+        {
+          "id": 417,
+          "question": "PARRY, the 1972 chatbot written by psychiatrist Kenneth Colby, simulated...",
+          "option_1": "a friendly online travel booking agent",
+          "option_2": "a former world championship chess player",
+          "option_3": "a person with paranoid schizophrenia",
+          "option_4": "a prime-time television weather forecaster",
+          "correct_answer": 3,
+          "category": "Milestones",
+          "note": "While ELIZA mimicked a therapist, PARRY played the patient.",
+          "source": "https://en.wikipedia.org/wiki/PARRY"
+        },
+        {
+          "id": 418,
+          "question": "Bagging (bootstrap aggregating) trains models on...",
+          "option_1": "random resamples of the training set",
+          "option_2": "data borrowed from other companies entirely",
+          "option_3": "only the most recent data rows",
+          "option_4": "hand-copied training examples",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "It improves stability and reduces variance and overfitting.",
+          "source": "https://en.wikipedia.org/wiki/Bootstrap_aggregating"
+        },
+        {
+          "id": 419,
+          "question": "Luma Labs' Dream Machine, launched in June 2024, turns text prompts or still images into...",
+          "option_1": "podcast episodes",
+          "option_2": "spreadsheet charts",
+          "option_3": "phone ringtones",
+          "option_4": "video clips",
+          "correct_answer": 4,
+          "category": "Today's AI tools",
+          "note": "The San Francisco company earlier built Genie, a 3D model generator.",
+          "source": "https://en.wikipedia.org/wiki/Dream_Machine_(text-to-video_model)"
+        },
+        {
+          "id": 420,
+          "question": "Source criticism means evaluating an information source for...",
+          "option_1": "overall document length and font size",
+          "option_2": "validity, reliability and relevance",
+          "option_3": "spelling and rhyme",
+          "option_4": "color and brightness",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "It applies to documents, people, speeches, photos and more.",
+          "source": "https://en.wikipedia.org/wiki/Source_criticism"
+        }
+      ]
     }
   ]
 }
