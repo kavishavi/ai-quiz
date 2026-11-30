@@ -4311,6 +4311,545 @@
           "source": "https://en.wikipedia.org/wiki/KITT"
         }
       ]
+    },
+    {
+      "date": "2027-01-05",
+      "questions": [
+        {
+          "id": 337,
+          "question": "A support vector machine separates classes by finding the hyperplane with...",
+          "option_1": "the fewest data points",
+          "option_2": "the largest margin",
+          "option_3": "the shortest file path",
+          "option_4": "the newest labels",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "SVMs are supervised models used for classification and regression.",
+          "source": "https://en.wikipedia.org/wiki/Support_vector_machine"
+        },
+        {
+          "id": 338,
+          "question": "Douglas Engelbart’s 1968 demo, later called \"The Mother of All Demos\", introduced which invention to the public?",
+          "option_1": "the laser printer",
+          "option_2": "the floppy disk drive",
+          "option_3": "the touchscreen",
+          "option_4": "the computer mouse",
+          "correct_answer": 4,
+          "category": "Milestones",
+          "note": "The demo also showed hypertext, networked computers and early graphical interfaces.",
+          "source": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+        },
+        {
+          "id": 339,
+          "question": "In reinforcement learning, Q-learning estimates the value of...",
+          "option_1": "taking an action in a given state",
+          "option_2": "storing a password in a file",
+          "option_3": "printing pages in a queue",
+          "option_4": "sorting a list by its size",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "It is a model-free algorithm introduced by Christopher Watkins.",
+          "source": "https://en.wikipedia.org/wiki/Q-learning"
+        },
+        {
+          "id": 340,
+          "question": "Apple Intelligence is Apple's built-in AI system for which devices?",
+          "option_1": "Galaxy, Tab and Watch",
+          "option_2": "Xbox, Surface and HoloLens",
+          "option_3": "iPhone, iPad and Mac",
+          "option_4": "Kindle and Echo",
+          "correct_answer": 3,
+          "category": "Today's AI tools",
+          "note": "Apple announced it at WWDC 2024.",
+          "source": "https://en.wikipedia.org/wiki/Apple_Intelligence"
+        },
+        {
+          "id": 341,
+          "question": "Media literacy is the ability to...",
+          "option_1": "type without looking at keys",
+          "option_2": "analyze and evaluate media messages",
+          "option_3": "repair televisions and radios",
+          "option_4": "memorize TV schedules",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "It is taught as a key skill for judging what to trust online.",
+          "source": "https://en.wikipedia.org/wiki/Media_literacy"
+        },
+        {
+          "id": 342,
+          "question": "The phrase 'existential risk from AI' means advanced AI could one day...",
+          "option_1": "make phones cost a little more",
+          "option_2": "slow down home wifi networks",
+          "option_3": "confuse old TV sets",
+          "option_4": "threaten humanity's long-term survival",
+          "correct_answer": 4,
+          "category": "AI in the world",
+          "note": "Experts and governments debate how serious and how near this risk is.",
+          "source": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "questions": [
+        {
+          "id": 343,
+          "question": "John McCarthy, organizer of the 1956 Dartmouth workshop, coined which term?",
+          "option_1": "personal computing",
+          "option_2": "software engineering",
+          "option_3": "artificial intelligence",
+          "option_4": "virtual reality",
+          "correct_answer": 3,
+          "category": "Milestones",
+          "note": "He also created the Lisp programming language.",
+          "source": "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)"
+        },
+        {
+          "id": 344,
+          "question": "A Markov decision process assumes the next state depends only on...",
+          "option_1": "the current state and action",
+          "option_2": "the full history of events",
+          "option_3": "the time of day it is",
+          "option_4": "the name of the program",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "MDPs are the standard math framework behind reinforcement learning.",
+          "source": "https://en.wikipedia.org/wiki/Markov_decision_process"
+        },
+        {
+          "id": 345,
+          "question": "Meta's AI assistant came pre-installed on the second generation of which smart glasses?",
+          "option_1": "Snap Spectacles",
+          "option_2": "Google Glass",
+          "option_3": "Bose Frames",
+          "option_4": "Ray-Ban Meta",
+          "correct_answer": 4,
+          "category": "Today's AI tools",
+          "note": "It can take input from the glasses' cameras.",
+          "source": "https://en.wikipedia.org/wiki/Meta_AI"
+        },
+        {
+          "id": 346,
+          "question": "In a romance scam, a fraudster fakes romantic interest online in order to get...",
+          "option_1": "free online language lessons",
+          "option_2": "money from the victim",
+          "option_3": "signed celebrity photos",
+          "option_4": "help with moving day",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "It is a confidence trick, and victims often overlook obvious warning signs.",
+          "source": "https://en.wikipedia.org/wiki/Romance_scam"
+        },
+        {
+          "id": 347,
+          "question": "Lethal autonomous weapons, sometimes called 'killer robots', can select and attack targets...",
+          "option_1": "without human control",
+          "option_2": "without any electricity",
+          "option_3": "without metal components",
+          "option_4": "without serial numbers",
+          "correct_answer": 1,
+          "category": "AI in the world",
+          "note": "Campaigners and many governments have called for rules restricting them.",
+          "source": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
+        },
+        {
+          "id": 348,
+          "question": "In the 2018 game Detroit: Become Human, the main playable characters are...",
+          "option_1": "vampire lords",
+          "option_2": "pirates",
+          "option_3": "androids",
+          "option_4": "medieval knights",
+          "correct_answer": 3,
+          "category": "Fun & culture",
+          "note": "It was developed by Quantic Dream.",
+          "source": "https://en.wikipedia.org/wiki/Detroit:_Become_Human"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "questions": [
+        {
+          "id": 349,
+          "question": "Monte Carlo tree search chooses moves by running many...",
+          "option_1": "disk defragmentation passes",
+          "option_2": "spelling and grammar checks",
+          "option_3": "printer alignment tests",
+          "option_4": "random playout simulations",
+          "correct_answer": 4,
+          "category": "How AI works",
+          "note": "It is used in game-playing programs, including Go engines.",
+          "source": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search"
+        },
+        {
+          "id": 350,
+          "question": "Udio is an AI tool that creates...",
+          "option_1": "maps from zip codes",
+          "option_2": "songs from text prompts",
+          "option_3": "charts from spreadsheets",
+          "option_4": "fonts from signatures",
+          "correct_answer": 2,
+          "category": "Today's AI tools",
+          "note": "It launched in beta in April 2024, founded by former Google DeepMind researchers.",
+          "source": "https://en.wikipedia.org/wiki/Udio"
+        },
+        {
+          "id": 351,
+          "question": "A filter bubble happens when algorithms mostly show someone...",
+          "option_1": "pages written in other alphabets",
+          "option_2": "websites that no longer exist",
+          "option_3": "content that matches their existing views",
+          "option_4": "documents marked as top secret",
+          "correct_answer": 3,
+          "category": "Using AI well",
+          "note": "The term was coined by internet activist Eli Pariser.",
+          "source": "https://en.wikipedia.org/wiki/Filter_bubble"
+        },
+        {
+          "id": 352,
+          "question": "Zipline's drones deliver which cargo to remote clinics?",
+          "option_1": "blood and medical supplies",
+          "option_2": "hot meals and fresh pizzas",
+          "option_3": "books and magazines",
+          "option_4": "flowers and gift cards",
+          "correct_answer": 1,
+          "category": "AI in the world",
+          "note": "Its delivery flights began in Rwanda in 2016.",
+          "source": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)"
+        },
+        {
+          "id": 353,
+          "question": "In The Mitchells vs. the Machines, a family faces an uprising of...",
+          "option_1": "dinosaurs",
+          "option_2": "zombies",
+          "option_3": "space aliens",
+          "option_4": "robots",
+          "correct_answer": 4,
+          "category": "Fun & culture",
+          "note": "The animated film came out on Netflix in 2021.",
+          "source": "https://en.wikipedia.org/wiki/The_Mitchells_vs._the_Machines"
+        },
+        {
+          "id": 354,
+          "question": "A random forest makes its predictions by combining many...",
+          "option_1": "search engines",
+          "option_2": "decision trees",
+          "option_3": "barcode scanners",
+          "option_4": "linear equations",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "Leo Breiman developed the method.",
+          "source": "https://en.wikipedia.org/wiki/Random_forest"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "questions": [
+        {
+          "id": 355,
+          "question": "Gemma is a family of open language models from...",
+          "option_1": "Google DeepMind",
+          "option_2": "Meta Platforms, Inc.",
+          "option_3": "Amazon Web Services",
+          "option_4": "Mozilla Foundation",
+          "correct_answer": 1,
+          "category": "Today's AI tools",
+          "note": "It is based on similar technologies as Gemini.",
+          "source": "https://en.wikipedia.org/wiki/Gemma_(language_model)"
+        },
+        {
+          "id": 356,
+          "question": "Phishing attacks try to trick people into handing over...",
+          "option_1": "old magazines and newspapers",
+          "option_2": "spare change and coupons",
+          "option_3": "passwords and sensitive information",
+          "option_4": "used tickets and receipts",
+          "correct_answer": 3,
+          "category": "Using AI well",
+          "note": "AI tools now help scammers write more convincing messages.",
+          "source": "https://en.wikipedia.org/wiki/Phishing"
+        },
+        {
+          "id": 357,
+          "question": "Project Maven is a US Department of Defense effort to apply AI to...",
+          "option_1": "composing marching band music",
+          "option_2": "analyzing drone imagery",
+          "option_3": "grading school spelling tests",
+          "option_4": "designing office furniture",
+          "correct_answer": 2,
+          "category": "AI in the world",
+          "note": "A 2017 Google contract for the project drew employee protests.",
+          "source": "https://en.wikipedia.org/wiki/Project_Maven"
+        },
+        {
+          "id": 358,
+          "question": "William Gibson's 1984 novel Neuromancer helped launch which genre?",
+          "option_1": "gothic romance",
+          "option_2": "cozy mystery",
+          "option_3": "pastoral poetry",
+          "option_4": "cyberpunk",
+          "correct_answer": 4,
+          "category": "Fun & culture",
+          "note": "It won the Hugo, Nebula and Philip K. Dick awards.",
+          "source": "https://en.wikipedia.org/wiki/Neuromancer"
+        },
+        {
+          "id": 359,
+          "question": "The k-nearest neighbors algorithm classifies a point by looking at...",
+          "option_1": "the newest server log entries",
+          "option_2": "the longest text fields",
+          "option_3": "the closest labeled examples",
+          "option_4": "the highest numbered rows",
+          "correct_answer": 3,
+          "category": "AI basics",
+          "note": "It is a non-parametric method used for classification and regression.",
+          "source": "https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm"
+        },
+        {
+          "id": 360,
+          "question": "Arthur Samuel coined the term 'machine learning' in 1959 while at...",
+          "option_1": "IBM",
+          "option_2": "Intel",
+          "option_3": "Xerox PARC",
+          "option_4": "General Electric",
+          "correct_answer": 1,
+          "category": "Milestones",
+          "note": "His checkers program improved by playing games against itself.",
+          "source": "https://en.wikipedia.org/wiki/Arthur_Samuel_(computer_scientist)"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "questions": [
+        {
+          "id": 361,
+          "question": "Information privacy is about how personal data gets...",
+          "option_1": "painted, framed, hung and sold",
+          "option_2": "collected, used and shared",
+          "option_3": "cooked, served and eaten",
+          "option_4": "sung, played and danced",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "A simple rule: avoid pasting sensitive personal details into AI chatbots.",
+          "source": "https://en.wikipedia.org/wiki/Information_privacy"
+        },
+        {
+          "id": 362,
+          "question": "The 'AI arms race' mainly describes rivalry between...",
+          "option_1": "Apple and Samsung",
+          "option_2": "Netflix and Disney",
+          "option_3": "Boeing and Airbus",
+          "option_4": "the United States and China",
+          "correct_answer": 4,
+          "category": "AI in the world",
+          "note": "It covers both governments and tech companies competing to lead in AI.",
+          "source": "https://en.wikipedia.org/wiki/Artificial_intelligence_arms_race"
+        },
+        {
+          "id": 363,
+          "question": "In Harlan Ellison's story 'I Have No Mouth, and I Must Scream', the last humans are tormented by...",
+          "option_1": "a supercomputer named AM",
+          "option_2": "a weather satellite named ZEUS",
+          "option_3": "an android named REX",
+          "option_4": "a computer named MOTHER",
+          "correct_answer": 1,
+          "category": "Fun & culture",
+          "note": "Ellison's story won a Hugo Award.",
+          "source": "https://en.wikipedia.org/wiki/I_Have_No_Mouth%2C_and_I_Must_Scream"
+        },
+        {
+          "id": 364,
+          "question": "The naive Bayes classifier is 'naive' because it treats all features as...",
+          "option_1": "equally easy to measure",
+          "option_2": "stored together in one table",
+          "option_3": "independent of each other",
+          "option_4": "drawn from one decade",
+          "correct_answer": 3,
+          "category": "AI basics",
+          "note": "It is a classic choice for spam filtering.",
+          "source": "https://en.wikipedia.org/wiki/Naive_Bayes_classifier"
+        },
+        {
+          "id": 365,
+          "question": "SHRDLU, an early natural-language program, moved objects around in a virtual world of...",
+          "option_1": "chess pieces",
+          "option_2": "toy blocks",
+          "option_3": "playing cards",
+          "option_4": "pool balls",
+          "correct_answer": 2,
+          "category": "Milestones",
+          "note": "Terry Winograd wrote it at MIT around 1970.",
+          "source": "https://en.wikipedia.org/wiki/SHRDLU"
+        },
+        {
+          "id": 366,
+          "question": "A multilayer perceptron contains at least one...",
+          "option_1": "power supply",
+          "option_2": "menu ribbon",
+          "option_3": "title bar",
+          "option_4": "hidden layer",
+          "correct_answer": 4,
+          "category": "How AI works",
+          "note": "It is a feedforward network typically trained with backpropagation.",
+          "source": "https://en.wikipedia.org/wiki/Multilayer_perceptron"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "questions": [
+        {
+          "id": 367,
+          "question": "The 2004 and 2005 DARPA Grand Challenges awarded prize money for...",
+          "option_1": "humanoid robots",
+          "option_2": "real-time speech translators",
+          "option_3": "autonomous vehicles",
+          "option_4": "chess computers",
+          "correct_answer": 3,
+          "category": "AI in the world",
+          "note": "In 2005, Stanley won by finishing a 132-mile desert course.",
+          "source": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge"
+        },
+        {
+          "id": 368,
+          "question": "Doraemon is a robot cat sent back in time to help a boy named...",
+          "option_1": "Nobita",
+          "option_2": "Ash Ketchum",
+          "option_3": "Son Goku",
+          "option_4": "Conan Edogawa",
+          "correct_answer": 1,
+          "category": "Fun & culture",
+          "note": "The manga by Fujiko F. Fujio began in 1969.",
+          "source": "https://en.wikipedia.org/wiki/Doraemon"
+        },
+        {
+          "id": 369,
+          "question": "The bias-variance tradeoff in machine learning is the tension between...",
+          "option_1": "uploading and downloading",
+          "option_2": "encrypting and then decrypting",
+          "option_3": "compressing and archiving",
+          "option_4": "underfitting and overfitting",
+          "correct_answer": 4,
+          "category": "AI basics",
+          "note": "High bias can underfit the data, while high variance can overfit it.",
+          "source": "https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff"
+        },
+        {
+          "id": 370,
+          "question": "The General Problem Solver of 1957 was built by Allen Newell, J.C. Shaw and...",
+          "option_1": "Alan Turing",
+          "option_2": "Herbert Simon",
+          "option_3": "Grace Hopper",
+          "option_4": "John von Neumann",
+          "correct_answer": 2,
+          "category": "Milestones",
+          "note": "It was an early attempt at a universal problem-solving machine.",
+          "source": "https://en.wikipedia.org/wiki/General_Problem_Solver"
+        },
+        {
+          "id": 371,
+          "question": "Stochastic gradient descent estimates the gradient from...",
+          "option_1": "the entire dataset every step",
+          "option_2": "a printed reference table",
+          "option_3": "a small random subset of data",
+          "option_4": "the oldest record kept on file",
+          "correct_answer": 3,
+          "category": "How AI works",
+          "note": "It is the workhorse optimizer for training neural networks.",
+          "source": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent"
+        },
+        {
+          "id": 372,
+          "question": "Replit is a browser-based platform for...",
+          "option_1": "writing and running code",
+          "option_2": "editing vacation photos",
+          "option_3": "filing annual tax returns",
+          "option_4": "booking hotel rooms",
+          "correct_answer": 1,
+          "category": "Today's AI tools",
+          "note": "Its Replit Agent builds apps from plain-language descriptions.",
+          "source": "https://en.wikipedia.org/wiki/Replit"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "questions": [
+        {
+          "id": 373,
+          "question": "In the 1999 film The Iron Giant, young Hogarth befriends...",
+          "option_1": "a talking scarecrow",
+          "option_2": "a friendly sea monster",
+          "option_3": "a flying bicycle",
+          "option_4": "a giant robot from outer space",
+          "correct_answer": 4,
+          "category": "Fun & culture",
+          "note": "It was Brad Bird's directorial debut.",
+          "source": "https://en.wikipedia.org/wiki/The_Iron_Giant"
+        },
+        {
+          "id": 374,
+          "question": "A confusion matrix is a table used to describe...",
+          "option_1": "a database's storage and retrieval layout",
+          "option_2": "a classifier's prediction performance",
+          "option_3": "a network's cable wiring",
+          "option_4": "a keyboard's key arrangement",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "It is also called an error matrix.",
+          "source": "https://en.wikipedia.org/wiki/Confusion_matrix"
+        },
+        {
+          "id": 375,
+          "question": "The Cyc project, started by Douglas Lenat in 1984, aims to encode...",
+          "option_1": "stock market history",
+          "option_2": "satellite weather data",
+          "option_3": "common-sense knowledge",
+          "option_4": "telephone directories",
+          "correct_answer": 3,
+          "category": "Milestones",
+          "note": "Its goal is a knowledge base of everyday facts for AI reasoning.",
+          "source": "https://en.wikipedia.org/wiki/Cyc"
+        },
+        {
+          "id": 376,
+          "question": "Word2vec represents each word as...",
+          "option_1": "a numerical vector",
+          "option_2": "an audio waveform",
+          "option_3": "a barcode image",
+          "option_4": "a spreadsheet formula",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "Words used in similar contexts end up close together in the vector space.",
+          "source": "https://en.wikipedia.org/wiki/Word2vec"
+        },
+        {
+          "id": 377,
+          "question": "In 2018, Waymo launched Waymo One, a commercial self-driving ride service, in...",
+          "option_1": "Portland",
+          "option_2": "Minneapolis",
+          "option_3": "Albuquerque",
+          "option_4": "Phoenix",
+          "correct_answer": 4,
+          "category": "Today's AI tools",
+          "note": "Waymo began as Google's self-driving car project.",
+          "source": "https://en.wikipedia.org/wiki/Waymo"
+        },
+        {
+          "id": 378,
+          "question": "A digital detox means...",
+          "option_1": "buying a much faster wifi router",
+          "option_2": "taking a break from digital devices",
+          "option_3": "blowing dust from a keyboard",
+          "option_4": "permanently deleting every single photo",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "It usually means refraining from phones, computers or social media for a period.",
+          "source": "https://en.wikipedia.org/wiki/Digital_detox"
+        }
+      ]
     }
   ]
-        }
+}
