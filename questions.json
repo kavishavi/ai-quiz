@@ -1982,7 +1982,7 @@
           "option_1": "no humans are involved at all",
           "option_2": "a human reviews the AI's actions",
           "option_3": "the AI steers a person's body",
-          "option_4": "a human reviews AI actions",
+          "option_4": "the AI trains itself with no data",
           "correct_answer": 2,
           "category": "Using AI well",
           "note": "A good pattern for high-stakes uses like medicine or money.",
