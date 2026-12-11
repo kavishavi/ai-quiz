@@ -9162,6 +9162,545 @@
           "source": "https://en.wikipedia.org/wiki/Gaussian_process"
         }
       ]
+    },
+    {
+      "date": "2027-03-09",
+      "questions": [
+        {
+          "id": 715,
+          "question": "In machine learning classification, 'recall' is the fraction of relevant instances that...",
+          "option_1": "were marked irrelevant by the scoring model",
+          "option_2": "were actually retrieved",
+          "option_3": "appeared twice in the training set",
+          "option_4": "were removed as exact duplicates",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "Precision is the other side: the fraction of retrieved instances that are relevant. The two trade off against each other.",
+          "source": "https://en.wikipedia.org/wiki/Precision_and_recall"
+        },
+        {
+          "id": 716,
+          "question": "Hill climbing, a basic optimization algorithm, works by...",
+          "option_1": "jumping directly to the best solution anywhere",
+          "option_2": "sorting all candidate solutions by their names",
+          "option_3": "averaging every possible solution into one",
+          "option_4": "repeatedly making small changes that improve the current solution",
+          "correct_answer": 4,
+          "category": "How AI works",
+          "note": "It starts from an arbitrary solution and stops when no incremental change improves it; it can be applied to the travelling salesman problem.",
+          "source": "https://en.wikipedia.org/wiki/Hill_climbing"
+        },
+        {
+          "id": 717,
+          "question": "AI literacy means being able to critically evaluate AI technologies and...",
+          "option_1": "use AI as a tool online, at home, and in the workplace",
+          "option_2": "programming neural networks without any libraries",
+          "option_3": "building robots as a career",
+          "option_4": "memorizing every AI model name ever released",
+          "correct_answer": 1,
+          "category": "Using AI well",
+          "note": "The goal is informed decisions when using tools like virtual assistants and generative AI.",
+          "source": "https://en.wikipedia.org/wiki/AI_literacy"
+        },
+        {
+          "id": 718,
+          "question": "Lisp, the programming language long associated with AI research, was designed by...",
+          "option_1": "Dennis Ritchie",
+          "option_2": "Alan Kay",
+          "option_3": "John McCarthy",
+          "option_4": "Bjarne Stroustrup",
+          "correct_answer": 3,
+          "category": "Milestones",
+          "note": "It first appeared in 1960, and its name comes from list processing. Ritchie created C, Van Rossum Python and Stroustrup C++.",
+          "source": "https://en.wikipedia.org/wiki/Lisp_(programming_language)"
+        },
+        {
+          "id": 719,
+          "question": "Natural language generation (NLG) is a software process that...",
+          "option_1": "translates DNA sequences into proteins",
+          "option_2": "produces natural language output",
+          "option_3": "generates random phone numbers entirely on demand",
+          "option_4": "draws fractal patterns on the screen",
+          "correct_answer": 2,
+          "category": "Today's AI tools",
+          "note": "It is the subfield of AI and computational linguistics concerned with building systems that produce text.",
+          "source": "https://en.wikipedia.org/wiki/Natural_language_generation"
+        },
+        {
+          "id": 720,
+          "question": "Pony.ai, founded in 2016 by former Baidu developers, operates...",
+          "option_1": "a nationwide chain of professional driver training schools",
+          "option_2": "an online auction marketplace for used cars",
+          "option_3": "an electric scooter factory located in Beijing",
+          "option_4": "driverless ride-hailing services in China",
+          "correct_answer": 4,
+          "category": "AI in the world",
+          "note": "It holds permits for fully driverless ride-hailing in Beijing and Guangzhou and has partnered with Toyota.",
+          "source": "https://en.wikipedia.org/wiki/Pony.ai"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "questions": [
+        {
+          "id": 721,
+          "question": "The bag-of-words model in text analysis represents a document as...",
+          "option_1": "a parse tree of its grammar and syntax",
+          "option_2": "a timeline of its sentences",
+          "option_3": "an unordered collection of its words",
+          "option_4": "a list of its syllable counts only",
+          "correct_answer": 3,
+          "category": "AI basics",
+          "note": "It disregards word order but captures multiplicity, and is common in document classification.",
+          "source": "https://en.wikipedia.org/wiki/Bag-of-words_model"
+        },
+        {
+          "id": 722,
+          "question": "A conditional random field (CRF) is a probabilistic graphical model often used for...",
+          "option_1": "labeling sequential data, such as part-of-speech tagging",
+          "option_2": "rendering three-dimensional graphics for modern video game engines",
+          "option_3": "compressing video files for faster download",
+          "option_4": "managing physical memory",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "CRFs are used in natural language processing, biological sequence analysis and computer vision.",
+          "source": "https://en.wikipedia.org/wiki/Conditional_random_field"
+        },
+        {
+          "id": 723,
+          "question": "In social media, an echo chamber is an environment where a person...",
+          "option_1": "receives a fully balanced mix of every possible viewpoint",
+          "option_2": "hears only official announcements",
+          "option_3": "must pay before reading news",
+          "option_4": "mostly encounters views that reinforce their own opinions",
+          "correct_answer": 4,
+          "category": "Using AI well",
+          "note": "Existing views circulate by repetition inside a closed system, insulated from rebuttal.",
+          "source": "https://en.wikipedia.org/wiki/Echo_chamber_(media)"
+        },
+        {
+          "id": 724,
+          "question": "IBM's TrueNorth, developed in 2014, is a microchip architecture designed to be closer in structure to...",
+          "option_1": "a simple solar-powered pocket calculator",
+          "option_2": "the human brain",
+          "option_3": "a color television screen",
+          "option_4": "a small diesel engine",
+          "correct_answer": 2,
+          "category": "Milestones",
+          "note": "It is a neuromorphic design, unlike the von Neumann architecture used in conventional computers.",
+          "source": "https://en.wikipedia.org/wiki/TrueNorth"
+        },
+        {
+          "id": 725,
+          "question": "Word-sense disambiguation is the language-technology task of...",
+          "option_1": "identifying which meaning of a word is intended in context",
+          "option_2": "checking each word's spelling against a dictionary",
+          "option_3": "counting how many letters each word has",
+          "option_4": "translating words into sign language",
+          "correct_answer": 1,
+          "category": "Today's AI tools",
+          "note": "Humans do it subconsciously; computers need explicit methods to do it.",
+          "source": "https://en.wikipedia.org/wiki/Word-sense_disambiguation"
+        },
+        {
+          "id": 726,
+          "question": "The animated anthology 'Love, Death + Robots', whose episodes often feature AI and robots, is distributed by...",
+          "option_1": "HBO",
+          "option_2": "Paramount+",
+          "option_3": "Netflix",
+          "option_4": "Hulu",
+          "correct_answer": 3,
+          "category": "Fun & culture",
+          "note": "It evolved from a planned Heavy Metal film reboot by David Fincher and Tim Miller; the first season released in March 2019.",
+          "source": "https://en.wikipedia.org/wiki/Love,_Death_+_Robots"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "questions": [
+        {
+          "id": 727,
+          "question": "In language modeling, a 'bigram' is...",
+          "option_1": "a word that carries two different meanings",
+          "option_2": "a pair of rhyming lines",
+          "option_3": "a two-letter acronym",
+          "option_4": "a sequence of two adjacent symbols",
+          "correct_answer": 4,
+          "category": "AI basics",
+          "note": "An n-gram of size 1 is a unigram and size 2 a bigram; the symbols can be letters, syllables or whole words.",
+          "source": "https://en.wikipedia.org/wiki/N-gram"
+        },
+        {
+          "id": 728,
+          "question": "Neuro-symbolic AI combines neural networks with...",
+          "option_1": "quantum computing hardware running many operations in parallel",
+          "option_2": "symbolic approaches like knowledge representation and reasoning",
+          "option_3": "handwritten paper records kept in archives",
+          "option_4": "analog radio signals broadcast over the air",
+          "correct_answer": 2,
+          "category": "How AI works",
+          "note": "The combination aims at AI that is more robust, more reliable and more trustworthy.",
+          "source": "https://en.wikipedia.org/wiki/Neurosymbolic_AI"
+        },
+        {
+          "id": 729,
+          "question": "Audio deepfake technology, also called voice cloning, generates speech that...",
+          "option_1": "translating spoken sentences between two human languages",
+          "option_2": "removing noise from phone calls",
+          "option_3": "convincingly mimics a specific person saying things they never said",
+          "option_4": "converting recorded speech into written text files",
+          "correct_answer": 3,
+          "category": "Using AI well",
+          "note": "It synthesizes phrases or sentences the person has never spoken, which is why unexpected calls asking for money deserve a second check.",
+          "source": "https://en.wikipedia.org/wiki/Voice_cloning"
+        },
+        {
+          "id": 730,
+          "question": "SWE-bench measures AI coding agents by giving them tasks drawn from...",
+          "option_1": "real issues filed and fixed in open-source Python repositories",
+          "option_2": "handwritten math puzzles collected from textbooks",
+          "option_3": "recipes from websites",
+          "option_4": "spelling tests designed for school children",
+          "correct_answer": 1,
+          "category": "Milestones",
+          "note": "Its 2,294 tasks come from 12 Python repositories; django alone supplies 850 of them and sympy another 386.",
+          "source": "https://en.wikipedia.org/wiki/SWE-bench"
+        },
+        {
+          "id": 731,
+          "question": "Algorithmic composition is the technique of...",
+          "option_1": "playing real instruments with robotic hands",
+          "option_2": "recording concerts onto magnetic tape",
+          "option_3": "tuning pianos by hand",
+          "option_4": "using algorithms to create music",
+          "correct_answer": 4,
+          "category": "Today's AI tools",
+          "note": "Formal sets of rules have been used to compose music for centuries; the procedures of Western counterpoint can often be reduced to them.",
+          "source": "https://en.wikipedia.org/wiki/Music_generation"
+        },
+        {
+          "id": 732,
+          "question": "Shield AI, the San Diego startup founded in 2015, builds...",
+          "option_1": "smart kitchen appliances for restaurants",
+          "option_2": "AI-powered defense technology",
+          "option_3": "educational toys for very young children",
+          "option_4": "automated farming and irrigation equipment",
+          "correct_answer": 2,
+          "category": "AI in the world",
+          "note": "It was founded by former Navy SEAL officer Brandon Tseng, his brother Ryan Tseng, and Andrew Reiter.",
+          "source": "https://en.wikipedia.org/wiki/Shield_AI"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "questions": [
+        {
+          "id": 733,
+          "question": "'Big data' primarily refers to data sets that are...",
+          "option_1": "too large or complex for traditional data-processing software",
+          "option_2": "owned by the biggest technology companies around the entire world",
+          "option_3": "stored exclusively on very large hard disks",
+          "option_4": "always collected from social media",
+          "correct_answer": 1,
+          "category": "AI basics",
+          "note": "Its challenges include capturing data, storage, analysis, search, sharing, transfer, visualization and updating.",
+          "source": "https://en.wikipedia.org/wiki/Big_data"
+        },
+        {
+          "id": 734,
+          "question": "Evolutionary computation tackles problems by keeping a population of candidate solutions and...",
+          "option_1": "sending every candidate solution to human voters for manual scoring",
+          "option_2": "printing candidates on paper",
+          "option_3": "iteratively removing weaker ones while introducing random changes",
+          "option_4": "storing candidates without ever changing them",
+          "correct_answer": 3,
+          "category": "How AI works",
+          "note": "Mutation, recombination and natural selection, borrowed from biology, serve as its role models.",
+          "source": "https://en.wikipedia.org/wiki/Evolutionary_computation"
+        },
+        {
+          "id": 735,
+          "question": "Web scraping means extracting data from websites, typically...",
+          "option_1": "only through the site's own internal search box",
+          "option_2": "automatically, using a bot or web crawler",
+          "option_3": "by hand with pencil and paper",
+          "option_4": "phoning the site owner",
+          "correct_answer": 2,
+          "category": "Using AI well",
+          "note": "The gathered data is usually copied from the web into a central local database.",
+          "source": "https://en.wikipedia.org/wiki/Web_scraping"
+        },
+        {
+          "id": 736,
+          "question": "Latent Dirichlet allocation (LDA) is a generative statistical model used to discover...",
+          "option_1": "unknown planets hiding in distant deep-space telescope images",
+          "option_2": "viruses in email attachments",
+          "option_3": "invisible defects in finished metal parts",
+          "option_4": "hidden topics in a collection of documents",
+          "correct_answer": 4,
+          "category": "Milestones",
+          "note": "Given a set of news articles, LDA might find that one topic is characterized by a particular cluster of words.",
+          "source": "https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation"
+        },
+        {
+          "id": 737,
+          "question": "Sakana AI, the Tokyo-based AI company founded in 2023, takes its name from the Japanese word for...",
+          "option_1": "sparrow",
+          "option_2": "otter",
+          "option_3": "fish",
+          "option_4": "eagle",
+          "correct_answer": 3,
+          "category": "Today's AI tools",
+          "note": "Its name evokes a school of fish forming a coherent entity from simple rules; co-founder Llion Jones co-authored \"Attention Is All You Need\".",
+          "source": "https://en.wikipedia.org/wiki/Sakana_AI"
+        },
+        {
+          "id": 738,
+          "question": "In games, procedural generation creates content...",
+          "option_1": "algorithmically rather than by hand",
+          "option_2": "by hiring larger teams of human artists",
+          "option_3": "by scanning and reusing old paintings",
+          "option_4": "copying competing games",
+          "correct_answer": 1,
+          "category": "Fun & culture",
+          "note": "L-systems, for example, can generate realistic-looking tree models from deterministic parameters and a random seed.",
+          "source": "https://en.wikipedia.org/wiki/Procedural_generation"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "questions": [
+        {
+          "id": 739,
+          "question": "Data science is an interdisciplinary field that uses statistics, computing and algorithms to...",
+          "option_1": "design faster hardware for computers",
+          "option_2": "extract knowledge from data",
+          "option_3": "write and test brand-new antivirus software programs",
+          "option_4": "manufacture memory chips and disk drives",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "It works on potentially noisy, structured or unstructured data, using coding tools like Python, SQL and R.",
+          "source": "https://en.wikipedia.org/wiki/Data_science"
+        },
+        {
+          "id": 740,
+          "question": "Genetic programming is an evolutionary AI technique that evolves...",
+          "option_1": "populations of genetically modified crops",
+          "option_2": "a ranked list of the most popular songs",
+          "option_3": "hand-drawn charts",
+          "option_4": "a population of computer programs",
+          "correct_answer": 4,
+          "category": "How AI works",
+          "note": "It applies selection by a fitness measure, mutation and crossover to the programs.",
+          "source": "https://en.wikipedia.org/wiki/Genetic_programming"
+        },
+        {
+          "id": 741,
+          "question": "Collaborative filtering, used by recommender systems, predicts what you will like based on...",
+          "option_1": "the ratings of other users with similar tastes",
+          "option_2": "numbers coming from a built-in random number generator chip",
+          "option_3": "your star sign and date of birth",
+          "option_4": "the prices of the items themselves",
+          "correct_answer": 1,
+          "category": "Using AI well",
+          "note": "People rate items such as videos or games, and the system predicts your rating from users whose ratings resemble yours.",
+          "source": "https://en.wikipedia.org/wiki/Collaborative_filtering"
+        },
+        {
+          "id": 742,
+          "question": "In natural language processing, a topic model discovers...",
+          "option_1": "an anonymous poem author",
+          "option_2": "the fastest route between two given cities",
+          "option_3": "the abstract topics occurring in a collection of documents",
+          "option_4": "the fair price of a particular used car",
+          "correct_answer": 3,
+          "category": "Milestones",
+          "note": "It is a frequently used text-mining tool for finding hidden semantic structures in text.",
+          "source": "https://en.wikipedia.org/wiki/Topic_model"
+        },
+        {
+          "id": 743,
+          "question": "In computer science, a software agent is a program that...",
+          "option_1": "runs only while a human operator is watching it work",
+          "option_2": "acts on behalf of a user or another program",
+          "option_3": "stores files without ever acting on them",
+          "option_4": "draws pictures whenever it is asked",
+          "correct_answer": 2,
+          "category": "Today's AI tools",
+          "note": "The term agent derives from the Latin agere, to do: an agreement to act on behalf of someone.",
+          "source": "https://en.wikipedia.org/wiki/Software_agent"
+        },
+        {
+          "id": 744,
+          "question": "Mind uploading is the hypothetical idea of using a brain scan to...",
+          "option_1": "upload every one of a person's holiday photos straight to the cloud",
+          "option_2": "charge a phone without plugging in any cable",
+          "option_3": "stream a person's music",
+          "option_4": "completely emulate a person's mental state in a digital computer",
+          "correct_answer": 4,
+          "category": "Fun & culture",
+          "note": "Related research areas include animal brain mapping, connectomics and brain-computer interfaces.",
+          "source": "https://en.wikipedia.org/wiki/Mind_uploading"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "questions": [
+        {
+          "id": 745,
+          "question": "Moravec's paradox observes that it is comparatively easy to make computers do well on intelligence tests, but hard to give them...",
+          "option_1": "enough memory to store an entire printed encyclopedia set",
+          "option_2": "the ability to switch themselves on",
+          "option_3": "the perception and mobility skills of a one-year-old",
+          "option_4": "a genuine sense of humor about losing",
+          "correct_answer": 3,
+          "category": "AI basics",
+          "note": "Hans Moravec wrote this in 1988; skills like recognizing faces needed millions of years of evolution.",
+          "source": "https://en.wikipedia.org/wiki/Moravec%27s_paradox"
+        },
+        {
+          "id": 746,
+          "question": "In computer vision, image segmentation means...",
+          "option_1": "partitioning a digital image into multiple meaningful segments",
+          "option_2": "printing an image in several paper parts",
+          "option_3": "password-protecting a digital image file",
+          "option_4": "sending an image by email in pieces",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "It is used, for example, to separate structures in medical scans.",
+          "source": "https://en.wikipedia.org/wiki/Image_segmentation"
+        },
+        {
+          "id": 747,
+          "question": "An 'open-weight' AI model is one whose...",
+          "option_1": "training data is always released to the public",
+          "option_2": "source code riddled with bugs",
+          "option_3": "weights are kept permanently secret from all",
+          "option_4": "learned weights are publicly released for others to download and use",
+          "correct_answer": 4,
+          "category": "Using AI well",
+          "note": "Permission to modify, fine-tune or redistribute the model depends on its license.",
+          "source": "https://en.wikipedia.org/wiki/Open-weight_model"
+        },
+        {
+          "id": 748,
+          "question": "Alpha-beta pruning speeds up the minimax algorithm in game-playing AI by...",
+          "option_1": "evaluating every possible continuation of the game through to the very end",
+          "option_2": "skipping moves that can no longer influence the final decision",
+          "option_3": "choosing its next moves completely at random",
+          "option_4": "copying the opponent",
+          "correct_answer": 2,
+          "category": "Milestones",
+          "note": "It is an adversarial search algorithm used for two-player games such as chess and Connect 4.",
+          "source": "https://en.wikipedia.org/wiki/Alpha-beta_pruning"
+        },
+        {
+          "id": 749,
+          "question": "A behavior tree, used in robotics and video games, describes...",
+          "option_1": "the slow evolution of animal behavior patterns over long stretches of time",
+          "option_2": "the seasonal growth patterns of real trees",
+          "option_3": "switching between a finite set of tasks in a modular fashion",
+          "option_4": "family trees of programmers",
+          "correct_answer": 3,
+          "category": "Today's AI tools",
+          "note": "It is a mathematical model of plan execution used in control systems and games.",
+          "source": "https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence)"
+        },
+        {
+          "id": 750,
+          "question": "'Empire of AI' is journalist Karen Hao's book reporting on the rise and impact of which company?",
+          "option_1": "OpenAI",
+          "option_2": "DeepMind",
+          "option_3": "Meta",
+          "option_4": "Amazon",
+          "correct_answer": 1,
+          "category": "AI in the world",
+          "note": "Hao covered the company for MIT Technology Review, and the book draws on interviews with a total of 300 people.",
+          "source": "https://en.wikipedia.org/wiki/Empire_of_AI"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "questions": [
+        {
+          "id": 751,
+          "question": "In information science, an ontology is...",
+          "option_1": "a secret type of password used for databases",
+          "option_2": "the scientific study of very ancient fossils",
+          "option_3": "a printed chart of stars in the night sky",
+          "option_4": "a formal naming and definition of the categories, properties and relations in a domain",
+          "correct_answer": 4,
+          "category": "AI basics",
+          "note": "It is a way of showing the properties of a subject area and how they are related.",
+          "source": "https://en.wikipedia.org/wiki/Ontology_(information_science)"
+        },
+        {
+          "id": 752,
+          "question": "Semantic similarity between two terms is based on...",
+          "option_1": "the total number of letters they share",
+          "option_2": "the likeness of their meaning",
+          "option_3": "how frequently the two words rhyme",
+          "option_4": "their distance in the alphabetical order",
+          "correct_answer": 2,
+          "category": "AI basics",
+          "note": "These are mathematical tools used to estimate the strength of the semantic relationship between units of language.",
+          "source": "https://en.wikipedia.org/wiki/Semantic_similarity"
+        },
+        {
+          "id": 753,
+          "question": "Neuroevolution uses evolutionary algorithms to...",
+          "option_1": "grow biological neurons in laboratory dishes",
+          "option_2": "design the layout of computer keyboards",
+          "option_3": "generate artificial neural networks",
+          "option_4": "compress audio files to much smaller sizes",
+          "correct_answer": 3,
+          "category": "How AI works",
+          "note": "It is most commonly applied in artificial life, general game playing and evolutionary robotics.",
+          "source": "https://en.wikipedia.org/wiki/Neuroevolution"
+        },
+        {
+          "id": 754,
+          "question": "Motion planning in robotics is the problem of finding...",
+          "option_1": "a sequence of valid moves from the start to the destination",
+          "option_2": "the cheapest robot available for purchase",
+          "option_3": "a catchy marketing name for the robot",
+          "option_4": "the serial number printed on the robot",
+          "correct_answer": 1,
+          "category": "How AI works",
+          "note": "Also called path planning or the piano mover's problem; a robot must avoid walls and not fall down stairs.",
+          "source": "https://en.wikipedia.org/wiki/Motion_planning"
+        },
+        {
+          "id": 755,
+          "question": "Lidar determines the range to an object by...",
+          "option_1": "listening very carefully for the echoes that bounce back",
+          "option_2": "weighing the target object with very great precision",
+          "option_3": "photographing it using an infrared film camera only",
+          "option_4": "timing laser light reflected back from it",
+          "correct_answer": 4,
+          "category": "How AI works",
+          "note": "The acronym stands for light detection and ranging; self-driving cars use it to scan their surroundings.",
+          "source": "https://en.wikipedia.org/wiki/Lidar"
+        },
+        {
+          "id": 756,
+          "question": "In gaming, an NPC (non-player character) is...",
+          "option_1": "the main hero of the story that the player directly controls throughout play",
+          "option_2": "a character in a game that is not controlled by a player",
+          "option_3": "a secret bonus level",
+          "option_4": "a particular type of handheld game console",
+          "correct_answer": 2,
+          "category": "Fun & culture",
+          "note": "The term originated in tabletop role-playing games, where it applies to characters controlled by the gamemaster.",
+          "source": "https://en.wikipedia.org/wiki/Non-player_character"
+        }
+      ]
     }
   ]
 }
