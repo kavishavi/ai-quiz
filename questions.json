@@ -9577,15 +9577,15 @@
         },
         {
           "id": 747,
-          "question": "An 'open-weight' AI model is one whose...",
-          "option_1": "training data is always released to the public",
-          "option_2": "source code riddled with bugs",
-          "option_3": "weights are kept permanently secret from all",
-          "option_4": "learned weights are publicly released for others to download and use",
+          "question": "With ChatGPT's \"memory\" feature turned on, the chatbot can...",
+          "option_1": "reads your private messages in your other apps",
+          "option_2": "shares your conversation history with other users",
+          "option_3": "keeps every conversation forever, with no way to delete it",
+          "option_4": "remembers details from your past chats for later replies",
           "correct_answer": 4,
           "category": "Using AI well",
-          "note": "Permission to modify, fine-tune or redistribute the model depends on its license.",
-          "source": "https://en.wikipedia.org/wiki/Open-weight_model"
+          "note": "Saved memories can be reviewed and deleted in Settings; temporary chats do not use or update memory.",
+          "source": "https://openai.com/index/memory-and-new-controls-for-chatgpt/"
         },
         {
           "id": 748,
